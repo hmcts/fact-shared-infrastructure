@@ -1,5 +1,4 @@
 # fact-shared-infrastructure
-
 Terraform for shared Azure infrastructure used by FaCT.
 
 This repository currently contains resources for both the legacy (old) FaCT platform and the current (new) FaCT platform. The sections below are split so the old-platform documentation can be removed in one pass when decommissioning is complete.
